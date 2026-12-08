@@ -1,0 +1,17 @@
+{
+  "name": "optical-link",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node tests/browser.mjs",
+    "build": "node scripts/build-reader.mjs"
+  },
+  "dependencies": {
+    "zxing-wasm": "3.1.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.65.2"
+  },
+  "private": true,
+  "type": "module"
+}
