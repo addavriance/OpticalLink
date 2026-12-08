@@ -1,0 +1,1 @@
+Bundled reader: zxing-wasm 3.1.8 (MIT), with ZXing-C++ and its bindings (Apache-2.0). See the adjacent license files. The JavaScript and WASM are built from the same package version and served locally.
